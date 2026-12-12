@@ -1,0 +1,7 @@
+build/
+release/
+*.zip
+__pycache__/
+*.csproj
+*.sln
+*.log
